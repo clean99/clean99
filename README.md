@@ -5,24 +5,24 @@
 
 ```text
 software-factory
-snapshot 2026-11-30, Asia/Singapore date
+snapshot 2026-12-02, Asia/Singapore date
 
-opened   193  since 2026-10-24
-merged   110  in 24 projects
+opened   204  since 2026-10-24
+merged   113  in 26 projects
 closed    10  without merge
-open      73
+open      81
 
 merge rate         102/129 79%
 merged, no rework  74/102  72%
 cohort: opened 14+ days ago (UTC dates)
 
-today    +0 opened  +0 merged  +0 closed
-7 days   +52 opened  +8 merged  +0 closed
+today    +1 opened  +0 merged  +0 closed
+7 days   +21 opened  +6 merged  +0 closed
 ```
 
 Printed by `bin/factory metrics card` from the public snapshot named in its second line. The figures are redrawn each time the site is published; this block is rewritten when the profile is synced. Nothing on this page runs live.
 
-<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-03 to 2026-11-30, Asia/Singapore dates: 101 pull requests opened, 59 merged and 4 closed without merge. Each event is dated by when it happened."></picture></a>
+<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-05 to 2026-12-02, Asia/Singapore dates: 89 pull requests opened, 40 merged and 2 closed without merge. Each event is dated by when it happened."></picture></a>
 
 **Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18 merged, 7th of 352 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (14, 27th of 441) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 226) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (11, 34th of 277) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (9, 5th of 79) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-11-30.
 
@@ -64,7 +64,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 
 - [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18): new Lingui, kysely-codegen, PurgeCSS, Web Test Runner and AWS CDK plugins, the last one also reading an existing `--app` directory as a cloud assembly; Babel and Stylelint configs are followed through `extends`; Babel, CSpell, SVGR, Relay, SWC, Storybook, Eleventy and npm-package-json-lint plugins read every config location and format their tools support; WebdriverIO runners, services and community reporters are no longer reported unused
 - [React Hook Form](https://github.com/react-hook-form/react-hook-form/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4) and [resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (9): `trigger` keeps nested field-array root errors and touches nested fields with `shouldTouch`; a Controller reads the current `shouldUnregister` on unmount; empty-string checkbox options; the io-ts and Effect resolvers honour `raw`; TypeBox and fluentvalidation-ts error paths; Valibot and arktype object-level checks such as matching passwords now block submission, including [path-less issues through typeschema](https://github.com/react-hook-form/resolvers/pull/898); `ajv-formats` v3 and [fluentvalidation-ts 4 and 5](https://github.com/react-hook-form/resolvers/pull/903) install without peer conflicts
-- [TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (3): Svelte and Vue adapters keep options and callbacks across updates and detach observers when the scroll element goes away
+- [TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4): Svelte and Vue adapters keep options and callbacks across updates and detach observers when the scroll element goes away; the core stops observing rows that a render detaches during a scroll element resize, which ended the `ResizeObserver loop` error in Solid lists
 - [Rollup](https://github.com/rollup/rollup/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4): keep line terminators in module ids; debug ID comments count toward chunk hashes, so a cached chunk is never served under a new build's file name; dynamic chunks of `index` files are named after their directory instead of a row of `index-<hash>.js`; string import and export names starting with `*` are kept instead of turning into namespace imports, being dropped or crashing the build
 - [SvelteKit](https://github.com/sveltejs/kit/pull/17590): use the UTF-8 byte length when reading inline assets
 - [h3](https://github.com/h3js/h3/pull/1624): cache preconditions follow the request method: a matching `If-None-Match` stops POST, PUT, PATCH and DELETE with `412` instead of `304`, and OPTIONS, TRACE and CONNECT ignore conditional headers
@@ -79,6 +79,8 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [Vue I18n](https://github.com/intlify/vue-i18n/pull/2824): a `computed` or `watch` over `t()` or `te()` now updates when `mergeLocaleMessage()` adds a nested key that was missing
 - [GraphQL Yoga](https://github.com/graphql-hive/graphql-yoga/pull/4683): the Prometheus plugin reuses deprecated-field scans for cached documents instead of walking the document on every request
 - [ZenStack](https://github.com/zenstackhq/zenstack/pull/2931): `@updatedAt(ignore: [...])` no longer leaks its `ignore` argument into the generated Prisma schema, which broke migrations and `db push`
+- [fork-ts-checker-webpack-plugin](https://github.com/TypeStrong/fork-ts-checker-webpack-plugin/pull/910): a production build fails instead of reporting success when the type-checking process crashes, for example when it runs out of `memoryLimit`
+- [Clack](https://github.com/bombshell-dev/clack/pull/653): `multiselect` draws a disabled option that is preselected through `initialValues` with the selected checkbox, matching the value it submits
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
