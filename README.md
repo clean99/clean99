@@ -8,11 +8,11 @@ software-factory
 snapshot 2026-12-03, Asia/Singapore date
 
 opened   209  since 2026-10-24
-merged   115  in 27 projects
+merged   115  in 28 projects
 closed    10  without merge
 open      84
 
-merge rate         102/129 79%
+merge rate         103/129 80%
 merged, no rework  74/102  72%
 cohort: opened 14+ days ago (UTC dates)
 
@@ -64,9 +64,10 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 
 - [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18): new Lingui, kysely-codegen, PurgeCSS, Web Test Runner and AWS CDK plugins, the last one also reading an existing `--app` directory as a cloud assembly; Babel and Stylelint configs are followed through `extends`; Babel, CSpell, SVGR, Relay, SWC, Storybook, Eleventy and npm-package-json-lint plugins read every config location and format their tools support; WebdriverIO runners, services and community reporters are no longer reported unused
 - [React Hook Form](https://github.com/react-hook-form/react-hook-form/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4) and [resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (9): `trigger` keeps nested field-array root errors and touches nested fields with `shouldTouch`; a Controller reads the current `shouldUnregister` on unmount; empty-string checkbox options; the io-ts and Effect resolvers honour `raw`; TypeBox and fluentvalidation-ts error paths; Valibot and arktype object-level checks such as matching passwords now block submission, including [path-less issues through typeschema](https://github.com/react-hook-form/resolvers/pull/898); `ajv-formats` v3 and [fluentvalidation-ts 4 and 5](https://github.com/react-hook-form/resolvers/pull/903) install without peer conflicts
-- [TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4): Svelte and Vue adapters keep options and callbacks across updates and detach observers when the scroll element goes away; the core stops observing rows that a render detaches during a scroll element resize, which ended the `ResizeObserver loop` error in Solid lists
+- [TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (5): Svelte and Vue adapters keep options and callbacks across updates and detach observers when the scroll element goes away; the Svelte adapter also reads a scroll element bound after the store subscribes, so the list no longer renders empty; the core stops observing rows that a render detaches during a scroll element resize, which ended the `ResizeObserver loop` error in Solid lists
 - [Rollup](https://github.com/rollup/rollup/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4): keep line terminators in module ids; debug ID comments count toward chunk hashes, so a cached chunk is never served under a new build's file name; dynamic chunks of `index` files are named after their directory instead of a row of `index-<hash>.js`; string import and export names starting with `*` are kept instead of turning into namespace imports, being dropped or crashing the build
 - [SvelteKit](https://github.com/sveltejs/kit/pull/17590): use the UTF-8 byte length when reading inline assets
+- [svelte-preprocess](https://github.com/sveltejs/svelte-preprocess/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): SugarSS 5 is accepted as a peer dependency; tilde Sass imports keep their file path, so a package's own relative `@use` resolves
 - [h3](https://github.com/h3js/h3/pull/1624): cache preconditions follow the request method: a matching `If-None-Match` stops POST, PUT, PATCH and DELETE with `412` instead of `304`, and OPTIONS, TRACE and CONNECT ignore conditional headers
 - [Solid](https://github.com/solidjs/solid/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (3): server-side stores sync array length on reconcile and start from an empty object when created without initial state; a server-rendered `Switch` picks nested and accessor `Match` branches instead of the fallback
 - [Lexical](https://github.com/meta/lexical/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): round-trip link titles and destinations through Markdown; preserve edits to imported bare links' destinations, labels and text formatting in `@lexical/mdast`
