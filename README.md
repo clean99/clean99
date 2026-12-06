@@ -8,7 +8,7 @@ software-factory
 snapshot 2026-12-05, Asia/Singapore date
 
 opened   218  since 2026-10-24
-merged   120  in 28 projects
+merged   120  in 29 projects
 closed    10  without merge
 open      88
 
@@ -83,6 +83,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [fork-ts-checker-webpack-plugin](https://github.com/TypeStrong/fork-ts-checker-webpack-plugin/pull/910): a production build fails instead of reporting success when the type-checking process crashes, for example when it runs out of `memoryLimit`
 - [Clack](https://github.com/bombshell-dev/clack/pull/653): `multiselect` draws a disabled option that is preselected through `initialValues` with the selected checkbox, matching the value it submits
 - [PDFKit](https://github.com/foliojs/pdfkit/pull/1889): wrapped text on a newly added page starts at that page's own left margin when left and right margins alternate, instead of keeping the previous page's x and crossing the right margin
+- [read-excel-file](https://github.com/catamphetamine/read-excel-file/pull/138): a worksheet whose relationship ID is `__proto__` is read as an ordinary sheet instead of failing with a TypeError or returning the wrong data
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
