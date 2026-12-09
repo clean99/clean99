@@ -5,25 +5,24 @@
 
 ```text
 software-factory
-snapshot 2026-12-07, Asia/Singapore date
+snapshot 2026-12-09, Asia/Singapore date
 
-opened   229  since 2026-10-24
-merged   123  in 30 projects
-closed    13  without merge
-open      93
+opened   231  since 2026-10-24
+merged   127  in 30 projects
+closed    14  without merge
+open      90
 
-merge rate         108/147 74%
-merged, no rework  78/108  72%
+merge rate         115/188 61%
+merged, no rework  83/115  72%
 cohort: opened 14+ days ago (UTC dates)
 
-today    +6 opened  +0 merged  +2 closed
-7 days   +26 opened  +12 merged  +3 closed
-not refreshed since 2026-12-07
+today    +0 opened  +3 merged  +0 closed
+7 days   +25 opened  +12 merged  +4 closed
 ```
 
 Printed by `bin/factory metrics card` from the public snapshot named in its second line. The figures are redrawn each time the site is published; this block is rewritten when the profile is synced. Nothing on this page runs live.
 
-<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-10 to 2026-12-07, Asia/Singapore dates: 104 pull requests opened, 35 merged and 4 closed without merge. Each event is dated by when it happened."></picture></a>
+<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-12 to 2026-12-09, Asia/Singapore dates: 104 pull requests opened, 32 merged and 5 closed without merge. Each event is dated by when it happened."></picture></a>
 
 **Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18 merged, 7th of 362 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (17, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 232) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 298) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (9, 5th of 81) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-06.
 
@@ -82,10 +81,10 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [GraphQL Yoga](https://github.com/graphql-hive/graphql-yoga/pull/4683): the Prometheus plugin reuses deprecated-field scans for cached documents instead of walking the document on every request
 - [ZenStack](https://github.com/zenstackhq/zenstack/pull/2931): `@updatedAt(ignore: [...])` no longer leaks its `ignore` argument into the generated Prisma schema, which broke migrations and `db push`
 - [fork-ts-checker-webpack-plugin](https://github.com/TypeStrong/fork-ts-checker-webpack-plugin/pull/910): a production build fails instead of reporting success when the type-checking process crashes, for example when it runs out of `memoryLimit`
-- [Clack](https://github.com/bombshell-dev/clack/pull/653): `multiselect` draws a disabled option that is preselected through `initialValues` with the selected checkbox, matching the value it submits
+- [Clack](https://github.com/bombshell-dev/clack/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): `multiselect` draws a disabled option that is preselected through `initialValues` with the selected checkbox, matching the value it submits; multiline messages in `text`, `password`, `date`, `multiline`, `selectKey` and `groupMultiselect` keep the guide on every continuation line, as `confirm` does
 - [PDFKit](https://github.com/foliojs/pdfkit/pull/1889): wrapped text on a newly added page starts at that page's own left margin when left and right margins alternate, instead of keeping the previous page's x and crossing the right margin
 - [read-excel-file](https://github.com/catamphetamine/read-excel-file/pull/138): a worksheet whose relationship ID is `__proto__` is read as an ordinary sheet instead of failing with a TypeError or returning the wrong data
-- [mp4box.js](https://github.com/gpac/mp4box.js/pull/597): TypeScript accepts the `colr` colour information that visual sample entries already parse, so `entry.colr` no longer fails to compile after `instanceof VisualSampleEntry`
+- [mp4box.js](https://github.com/gpac/mp4box.js/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): TypeScript accepts the `colr` colour information that visual sample entries already parse, so `entry.colr` no longer fails to compile after `instanceof VisualSampleEntry`; E-AC3 tracks report the channel count from `dec3` instead of the sample entry's fixed field, so a 5.1 file reports 6 channels
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
