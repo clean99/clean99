@@ -5,24 +5,24 @@
 
 ```text
 software-factory
-snapshot 2026-12-10, Asia/Singapore date
+snapshot 2026-12-11, Asia/Singapore date
 
-opened   231  since 2026-10-24
-merged   127  in 30 projects
+opened   235  since 2026-10-24
+merged   129  in 31 projects
 closed    14  without merge
-open      90
+open      92
 
-merge rate         115/193 60%
-merged, no rework  83/115  72%
+merge rate         117/193 61%
+merged, no rework  85/117  73%
 cohort: opened 14+ days ago (UTC dates)
 
-today    +0 opened  +0 merged  +0 closed
+today    +4 opened  +2 merged  +0 closed
 7 days   +18 opened  +9 merged  +4 closed
 ```
 
 Printed by `bin/factory metrics card` from the public snapshot named in its second line. The figures are redrawn each time the site is published; this block is rewritten when the profile is synced. Nothing on this page runs live.
 
-<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-13 to 2026-12-10, Asia/Singapore dates: 103 pull requests opened, 31 merged and 5 closed without merge. Each event is dated by when it happened."></picture></a>
+<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-14 to 2026-12-11, Asia/Singapore dates: 106 pull requests opened, 32 merged and 5 closed without merge. Each event is dated by when it happened."></picture></a>
 
 **Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18 merged, 7th of 362 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (17, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 232) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 298) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (9, 5th of 81) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-06.
 
@@ -85,6 +85,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [PDFKit](https://github.com/foliojs/pdfkit/pull/1889): wrapped text on a newly added page starts at that page's own left margin when left and right margins alternate, instead of keeping the previous page's x and crossing the right margin
 - [read-excel-file](https://github.com/catamphetamine/read-excel-file/pull/138): a worksheet whose relationship ID is `__proto__` is read as an ordinary sheet instead of failing with a TypeError or returning the wrong data
 - [mp4box.js](https://github.com/gpac/mp4box.js/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): TypeScript accepts the `colr` colour information that visual sample entries already parse, so `entry.colr` no longer fails to compile after `instanceof VisualSampleEntry`; E-AC3 tracks report the channel count from `dec3` instead of the sample entry's fixed field, so a 5.1 file reports 6 channels
+- [vue-sonner](https://github.com/xiaoluoboding/vue-sonner/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): `toast()` returns the ID of the toast it created even when called with `id: undefined`, so `toast.dismiss(id)` closes it, and an ID of `0` dismisses only that toast; unmounted toasts remove their `visibilitychange` listener from `document` instead of leaking one per toast
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
