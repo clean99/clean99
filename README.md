@@ -5,24 +5,24 @@
 
 ```text
 software-factory
-snapshot 2026-12-11, Asia/Singapore date
+snapshot 2026-12-12, Asia/Singapore date
 
-opened   235  since 2026-10-24
+opened   237  since 2026-10-24
 merged   129  in 31 projects
 closed    14  without merge
-open      92
+open      94
 
 merge rate         117/193 61%
 merged, no rework  85/117  73%
 cohort: opened 14+ days ago (UTC dates)
 
-today    +4 opened  +2 merged  +0 closed
-7 days   +18 opened  +9 merged  +4 closed
+today    +1 opened  +0 merged  +0 closed
+7 days   +18 opened  +8 merged  +4 closed
 ```
 
 Printed by `bin/factory metrics card` from the public snapshot named in its second line. The figures are redrawn each time the site is published; this block is rewritten when the profile is synced. Nothing on this page runs live.
 
-<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-14 to 2026-12-11, Asia/Singapore dates: 106 pull requests opened, 32 merged and 5 closed without merge. Each event is dated by when it happened."></picture></a>
+<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-15 to 2026-12-12, Asia/Singapore dates: 108 pull requests opened, 32 merged and 4 closed without merge. Each event is dated by when it happened."></picture></a>
 
 **Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18 merged, 7th of 362 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (17, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 232) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 298) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (9, 5th of 81) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-06.
 
