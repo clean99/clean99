@@ -8,7 +8,7 @@ software-factory
 snapshot 2026-12-13, Asia/Singapore date
 
 opened   248  since 2026-10-24
-merged   129  in 32 projects
+merged   129  in 34 projects
 closed    15  without merge
 open     104
 
@@ -87,6 +87,8 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [mp4box.js](https://github.com/gpac/mp4box.js/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): TypeScript accepts the `colr` colour information that visual sample entries already parse, so `entry.colr` no longer fails to compile after `instanceof VisualSampleEntry`; E-AC3 tracks report the channel count from `dec3` instead of the sample entry's fixed field, so a 5.1 file reports 6 channels
 - [vue-sonner](https://github.com/xiaoluoboding/vue-sonner/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): `toast()` returns the ID of the toast it created even when called with `id: undefined`, so `toast.dismiss(id)` closes it, and an ID of `0` dismisses only that toast; unmounted toasts remove their `visibilitychange` listener from `document` instead of leaking one per toast
 - [Raptor RDF](https://github.com/dajobe/raptor/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): relative IRIs such as `../xyz` resolve across empty path segments as RFC 3986 specifies; TriG accepts SPARQL-style `PREFIX` and `BASE` directives before a default graph, the form RDFLib writes
+- [Chibi-Scheme](https://github.com/ashinn/chibi-scheme/pull/1232): SRFI 41 `stream-fold` calls its procedure as `(proc base elem)`, the argument order the specification gives, so folds written against the SRFI no longer receive their arguments swapped
+- [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1594): with IE Grid translation on, `grid-row-gap` and `grid-column-gap` warn as `grid-gap` does when the grid lacks the template or autoplacement data the gap needs, instead of the gap being dropped from the prefixed tracks silently
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
