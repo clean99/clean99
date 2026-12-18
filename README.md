@@ -5,24 +5,24 @@
 
 ```text
 software-factory
-snapshot 2026-12-18, Asia/Singapore date
+snapshot 2026-12-19, Asia/Singapore date
 
 opened   259  since 2026-10-24
-merged   137  in 35 projects
+merged   139  in 36 projects
 closed    15  without merge
-open     107
+open     105
 
 merge rate         128/219 58%
 merged, no rework  90/128  70%
 cohort: opened 14+ days ago (UTC dates)
 
-today    +3 opened  +0 merged  +0 closed
-7 days   +23 opened  +8 merged  +1 closed
+today    +0 opened  +1 merged  +0 closed
+7 days   +12 opened  +10 merged  +1 closed
 ```
 
 Printed by `bin/factory metrics card` from the public snapshot named in its second line. The figures are redrawn each time the site is published; this block is rewritten when the profile is synced. Nothing on this page runs live.
 
-<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-21 to 2026-12-18, Asia/Singapore dates: 130 pull requests opened, 37 merged and 5 closed without merge. Each event is dated by when it happened."></picture></a>
+<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-22 to 2026-12-19, Asia/Singapore dates: 130 pull requests opened, 38 merged and 5 closed without merge. Each event is dated by when it happened."></picture></a>
 
 **Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18 merged, 9th of 369 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (17, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 240) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 307) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (10, 5th of 84) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-13.
 
@@ -90,6 +90,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [Chibi-Scheme](https://github.com/ashinn/chibi-scheme/pull/1232): SRFI 41 `stream-fold` calls its procedure as `(proc base elem)`, the argument order the specification gives, so folds written against the SRFI no longer receive their arguments swapped
 - [Autoprefixer](https://github.com/postcss/autoprefixer/pull/1594): with IE Grid translation on, `grid-row-gap` and `grid-column-gap` warn as `grid-gap` does when the grid lacks the template or autoplacement data the gap needs, instead of the gap being dropped from the prefixed tracks silently
 - [Cerberus](https://github.com/omnifed/cerberus/pull/2840): server-paginated DataGrid calls the page, page-size and sort handlers from the latest props instead of the ones captured at first render
+- [vis-timeline](https://github.com/visjs/vis-timeline/pull/2186): TypeScript accepts `Timeline.setCustomTimeMarker`, which the timeline already documented and implemented, with optional marker id and editable flag
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
