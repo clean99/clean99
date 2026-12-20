@@ -5,26 +5,26 @@
 
 ```text
 software-factory
-snapshot 2026-12-19, Asia/Singapore date
+snapshot 2026-12-20, Asia/Singapore date
 
-opened   262  since 2026-10-24
-merged   140  in 36 projects
+opened   265  since 2026-10-24
+merged   141  in 36 projects
 closed    16  without merge
-open     106
+open     108
 
-merge rate         128/221 58%
+merge rate         128/225 57%
 merged, no rework  90/128  70%
 cohort: opened 14+ days ago (UTC dates)
 
-today    +3 opened  +2 merged  +1 closed
-7 days   +15 opened  +11 merged  +2 closed
+today    +3 opened  +1 merged  +0 closed
+7 days   +13 opened  +8 merged  +1 closed
 ```
 
 Printed by `bin/factory metrics card` from the public snapshot named in its second line. The figures are redrawn each time the site is published; this block is rewritten when the profile is synced. Nothing on this page runs live.
 
-<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-22 to 2026-12-19, Asia/Singapore dates: 133 pull requests opened, 39 merged and 6 closed without merge. Each event is dated by when it happened."></picture></a>
+<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-23 to 2026-12-20, Asia/Singapore dates: 135 pull requests opened, 40 merged and 6 closed without merge. Each event is dated by when it happened."></picture></a>
 
-**Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18 merged, 9th of 369 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (17, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 240) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 307) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (10, 5th of 84) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-13.
+**Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18 merged, 9th of 369 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (17, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 240) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 307) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (11, 5th of 84) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-13.
 
 **Selected pull requests**
 
@@ -63,7 +63,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 **Merged upstream: frontend and tooling**
 
 - [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (18): new Lingui, kysely-codegen, PurgeCSS, Web Test Runner and AWS CDK plugins, the last one also reading an existing `--app` directory as a cloud assembly; Babel and Stylelint configs are followed through `extends`; Babel, CSpell, SVGR, Relay, SWC, Storybook, Eleventy and npm-package-json-lint plugins read every config location and format their tools support; WebdriverIO runners, services and community reporters are no longer reported unused
-- [React Hook Form](https://github.com/react-hook-form/react-hook-form/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4) and [resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (10): `trigger` keeps nested field-array root errors and touches nested fields with `shouldTouch`; a Controller reads the current `shouldUnregister` on unmount; empty-string checkbox options; the io-ts and Effect resolvers honour `raw`, and [Typanion preserves raw input values when coercions are enabled](https://github.com/react-hook-form/resolvers/pull/925); TypeBox and fluentvalidation-ts error paths; Valibot and arktype object-level checks such as matching passwords now block submission, including [path-less issues through typeschema](https://github.com/react-hook-form/resolvers/pull/898); `ajv-formats` v3 and [fluentvalidation-ts 4 and 5](https://github.com/react-hook-form/resolvers/pull/903) install without peer conflicts
+- [React Hook Form](https://github.com/react-hook-form/react-hook-form/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4) and [resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (11): `trigger` keeps nested field-array root errors and touches nested fields with `shouldTouch`; a Controller reads the current `shouldUnregister` on unmount; empty-string checkbox options; the io-ts and Effect resolvers honour `raw`, and [Typanion preserves raw input values when coercions are enabled](https://github.com/react-hook-form/resolvers/pull/925); TypeBox and fluentvalidation-ts error paths; [Superstruct reports errors for root fields named after `Object.prototype` members such as `toString`](https://github.com/react-hook-form/resolvers/pull/930); Valibot and arktype object-level checks such as matching passwords now block submission, including [path-less issues through typeschema](https://github.com/react-hook-form/resolvers/pull/898); `ajv-formats` v3 and [fluentvalidation-ts 4 and 5](https://github.com/react-hook-form/resolvers/pull/903) install without peer conflicts
 - [TanStack Virtual](https://github.com/TanStack/virtual/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (6): Svelte and Vue adapters keep options and callbacks across updates and detach observers when the scroll element goes away; the Svelte adapter also reads a scroll element bound after the store subscribes, so the list no longer renders empty; the core stops observing rows that a render detaches during a scroll element resize, which ended the `ResizeObserver loop` error in Solid lists; the Angular adapter tracks `getVirtualIndexes` in computed signals and effects so index reads update as the list scrolls
 - [Rollup](https://github.com/rollup/rollup/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (6): keep line terminators in module ids; debug ID comments count toward chunk hashes, so a cached chunk is never served under a new build's file name; dynamic chunks of `index` files are named after their directory instead of a row of `index-<hash>.js`; string import and export names starting with `*` are kept instead of turning into namespace imports, being dropped or crashing the build; plugin logs keep their unprefixed text in `originalMessage`, so custom `onLog` handlers no longer have to strip plugin and location prefixes; namespace objects follow a named default function or class after it is reassigned instead of keeping the old value
 - [SvelteKit](https://github.com/sveltejs/kit/pull/17590): use the UTF-8 byte length when reading inline assets
