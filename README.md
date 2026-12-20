@@ -8,11 +8,11 @@ software-factory
 snapshot 2026-12-20, Asia/Singapore date
 
 opened   265  since 2026-10-24
-merged   141  in 36 projects
+merged   141  in 37 projects
 closed    16  without merge
 open     108
 
-merge rate         128/225 57%
+merge rate         129/225 57%
 merged, no rework  90/128  70%
 cohort: opened 14+ days ago (UTC dates)
 
@@ -91,6 +91,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [Autoprefixer](https://github.com/postcss/autoprefixer/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): with IE Grid translation on, `grid-row-gap` and `grid-column-gap` warn as `grid-gap` does when the grid lacks the template or autoplacement data the gap needs, instead of the gap being dropped from the prefixed tracks silently; Grid values and `display` keywords are matched case-insensitively, so `display: GRID` no longer bypasses the `grid: false` default and uppercase `SPAN`, `AUTO-FIT` or `DENSE` translate and warn like their lowercase forms
 - [Cerberus](https://github.com/omnifed/cerberus/pull/2840): server-paginated DataGrid calls the page, page-size and sort handlers from the latest props instead of the ones captured at first render
 - [vis-timeline](https://github.com/visjs/vis-timeline/pull/2186): TypeScript accepts `Timeline.setCustomTimeMarker`, which the timeline already documented and implemented, with optional marker id and editable flag
+- [maska](https://github.com/beholdr/maska/pull/283): number masks for Spanish and Italian keep the dot grouping separator, so masking an already formatted `1.234.567` no longer collapses it to `1`
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
