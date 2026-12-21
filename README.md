@@ -13,7 +13,7 @@ closed    16  without merge
 open     109
 
 merge rate         133/230 58%
-merged, no rework  93/133  70%
+merged, no rework  97/133  73%
 cohort: opened 14+ days ago (UTC dates)
 
 today    +3 opened  +1 merged  +0 closed
