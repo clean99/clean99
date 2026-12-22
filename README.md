@@ -8,11 +8,11 @@ software-factory
 snapshot 2026-12-22, Asia/Singapore date
 
 opened   272  since 2026-10-24
-merged   144  in 37 projects
+merged   144  in 38 projects
 closed    17  without merge
 open     111
 
-merge rate         133/231 58%
+merge rate         134/231 58%
 merged, no rework  97/133  73%
 cohort: opened 14+ days ago (UTC dates)
 
@@ -70,6 +70,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [svelte-preprocess](https://github.com/sveltejs/svelte-preprocess/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): SugarSS 5 is accepted as a peer dependency; tilde Sass imports keep their file path, so a package's own relative `@use` resolves
 - [h3](https://github.com/h3js/h3/pull/1624): cache preconditions follow the request method: a matching `If-None-Match` stops POST, PUT, PATCH and DELETE with `412` instead of `304`, and OPTIONS, TRACE and CONNECT ignore conditional headers
 - [Solid](https://github.com/solidjs/solid/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (3): server-side stores sync array length on reconcile and start from an empty object when created without initial state; a server-rendered `Switch` picks nested and accessor `Match` branches instead of the fallback
+- [MobX](https://github.com/mobxjs/mobx/pull/4799): generator methods annotated `true` stay flows across repeated instances, and a subclass overriding one with `autoBind` no longer throws `Cannot delete property` during construction
 - [Lexical](https://github.com/meta/lexical/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (3): round-trip link titles and destinations through Markdown; copy only the selected part of a code block as Markdown; preserve edits to imported bare links' destinations, labels and text formatting in `@lexical/mdast`
 - [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7): color functions keep zero alpha in `hsla` and parse four-digit `#RGBA`; leading-decimal values such as `.5rem` stay CSS lengths instead of theme sizes; `use-hash` keeps its state in sync with the URL; hotkeys accept [physical letter codes such as `KeyK`](https://github.com/mantinedev/mantine/pull/9381); [Home and End activate tabs](https://github.com/mantinedev/mantine/pull/9382), not just focus them; [EmojiPicker arrow keys follow the RTL direction](https://github.com/mantinedev/mantine/pull/9487)
 - [Starlight](https://github.com/withastro/starlight/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): the sidebar autogenerates from the docs root; localized sites keep a directory named `constructor` in fallback pages, the language picker and alternate links
