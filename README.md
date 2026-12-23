@@ -94,7 +94,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [Cerberus](https://github.com/omnifed/cerberus/pull/2840): server-paginated DataGrid calls the page, page-size and sort handlers from the latest props instead of the ones captured at first render
 - [vis-timeline](https://github.com/visjs/vis-timeline/pull/2186): TypeScript accepts `Timeline.setCustomTimeMarker`, which the timeline already documented and implemented, with optional marker id and editable flag
 - [maska](https://github.com/beholdr/maska/pull/283): number masks for Spanish and Italian keep the dot grouping separator, so masking an already formatted `1.234.567` no longer collapses it to `1`
-- [motty](https://github.com/t8y2/motty/pull/3849): the main window bar keeps a draggable strip right of the new-tab button with many horizontal tabs instead of letting tab hit regions cover it
+- [motty](https://github.com/t8y2/motty/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): the main window bar keeps a draggable strip right of the new-tab button with many horizontal tabs instead of letting tab hit regions cover it; a picture copied in an RDP session now reaches the local clipboard without echoing back, even if the window loses focus mid-transfer
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
