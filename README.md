@@ -7,24 +7,24 @@
 software-factory
 snapshot 2026-12-24, Asia/Singapore date
 
-opened   302  since 2026-10-24
-merged   154  in 40 projects
-closed    20  without merge
-open     128
+opened   311  since 2026-10-24
+merged   159  in 40 projects
+closed    23  without merge
+open     129
 
-merge rate         134/231 58%
+merge rate         134/234 57%
 merged, no rework  98/134  73%
 cohort: opened 14+ days ago (UTC dates)
 
-today    +5 opened  +0 merged  +0 closed
-7 days   +46 opened  +17 merged  +5 closed
+today    +14 opened  +5 merged  +3 closed
+7 days   +55 opened  +22 merged  +8 closed
 ```
 
 Printed by `bin/factory metrics card` from the public snapshot named in its second line. The figures are redrawn each time the site is published; this block is rewritten when the profile is synced. Nothing on this page runs live.
 
-<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-27 to 2026-12-24, Asia/Singapore dates: 109 pull requests opened, 47 merged and 10 closed without merge. Each event is dated by when it happened."></picture></a>
+<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-27 to 2026-12-24, Asia/Singapore dates: 118 pull requests opened, 52 merged and 13 closed without merge. Each event is dated by when it happened."></picture></a>
 
-**Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (22 merged, 9th of 369 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (20, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 240) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 307) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 5th of 84) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-13.
+**Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (22 merged, 9th of 369 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (20, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (13, 16th of 240) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 307) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 5th of 84) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (10, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-13.
 
 **Selected pull requests**
 
@@ -72,7 +72,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [Solid](https://github.com/solidjs/solid/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (3): server-side stores sync array length on reconcile and start from an empty object when created without initial state; a server-rendered `Switch` picks nested and accessor `Match` branches instead of the fallback
 - [MobX](https://github.com/mobxjs/mobx/pull/4799): generator methods annotated `true` stay flows across repeated instances, and a subclass overriding one with `autoBind` no longer throws `Cannot delete property` during construction
 - [Lexical](https://github.com/meta/lexical/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (3): round-trip link titles and destinations through Markdown; copy only the selected part of a code block as Markdown; preserve edits to imported bare links' destinations, labels and text formatting in `@lexical/mdast`
-- [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (7): color functions keep zero alpha in `hsla` and parse four-digit `#RGBA`; leading-decimal values such as `.5rem` stay CSS lengths instead of theme sizes; `use-hash` keeps its state in sync with the URL; hotkeys accept [physical letter codes such as `KeyK`](https://github.com/mantinedev/mantine/pull/9381); [Home and End activate tabs](https://github.com/mantinedev/mantine/pull/9382), not just focus them; [EmojiPicker arrow keys follow the RTL direction](https://github.com/mantinedev/mantine/pull/9487)
+- [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (10): color functions keep zero alpha in `hsla` and parse four-digit `#RGBA`; leading-decimal values such as `.5rem` stay CSS lengths instead of theme sizes; `use-hash` keeps its state in sync with the URL; hotkeys accept [physical letter codes such as `KeyK`](https://github.com/mantinedev/mantine/pull/9381); [Home and End activate tabs](https://github.com/mantinedev/mantine/pull/9382), not just focus them; [EmojiPicker arrow keys follow the RTL direction](https://github.com/mantinedev/mantine/pull/9487); [color scheme setters switch under a Trusted Types CSP](https://github.com/mantinedev/mantine/pull/9648); [WeekView and YearView arrow keys follow the RTL direction](https://github.com/mantinedev/mantine/pull/9671); [MonthView places events, background events and "+N more" buttons under the right days in RTL](https://github.com/mantinedev/mantine/pull/9689)
 - [Starlight](https://github.com/withastro/starlight/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): the sidebar autogenerates from the docs root; localized sites keep a directory named `constructor` in fallback pages, the language picker and alternate links
 - [UnoCSS](https://github.com/unocss/unocss/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): preset-wind4 containment and arbitrary transform utilities
 - [awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing/pull/103): lists delivery-verifier among mutation-testing tools
