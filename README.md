@@ -8,7 +8,7 @@ software-factory
 snapshot 2026-12-25, Asia/Singapore date
 
 opened   357  since 2026-10-24
-merged   169  in 44 projects
+merged   169  in 45 projects
 closed    29  without merge
 open     159
 
@@ -99,6 +99,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [Filee](https://github.com/KnifeLemon/Filee/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): OpenRaster (`.ora`) drawings, the layered format Krita, MyPaint and GIMP save, convert as their stored merged picture instead of reporting the type unsupported; electronic invoices that come as XML alone (XRechnung, Peppol) convert to a readable page or a table of their lines
 - [fastfetch](https://github.com/fastfetch-cli/fastfetch/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (4): `physicaldisk.namePrefix` on macOS shows the disks that match the prefix again instead of hiding them; the `test-format` checks pass in builds without wcwidth support; the DNS module finds IPv6 servers behind systemd-resolved, and file counts above 32 bits print correctly
 - [Fabric](https://github.com/danielmiessler/Fabric/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): `fabric -y --transcript` works for videos whose title is longer than the file name limit, such as long Hindi, Thai, Chinese or Japanese titles; `fabric -q` sends the whole question to Jina search when it contains `#`, `?` or `%`, instead of cutting it or failing
+- [Select2](https://github.com/select2/select2/pull/6549): the Macedonian length messages say how many characters are missing or too many, instead of `undefined` or the limit
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
