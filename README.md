@@ -5,26 +5,26 @@
 
 ```text
 software-factory
-snapshot 2026-12-25, Asia/Singapore date
+snapshot 2026-12-26, Asia/Singapore date
 
-opened   357  since 2026-10-24
-merged   169  in 46 projects
-closed    29  without merge
-open     159
+opened   390  since 2026-10-24
+merged   179  in 47 projects
+closed    30  without merge
+open     181
 
-merge rate         135/239 56%
-merged, no rework  99/135  73%
+merge rate         137/248 55%
+merged, no rework  100/137 73%
 cohort: opened 14+ days ago (UTC dates)
 
-today    +41 opened  +8 merged  +5 closed
-7 days   +98 opened  +31 merged  +14 closed
+today    +14 opened  +7 merged  +1 closed
+7 days   +128 opened  +39 merged  +14 closed
 ```
 
 Printed by `bin/factory metrics card` from the public snapshot named in its second line. The figures are redrawn each time the site is published; this block is rewritten when the profile is synced. Nothing on this page runs live.
 
-<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-28 to 2026-12-25, Asia/Singapore dates: 164 pull requests opened, 61 merged and 19 closed without merge. Each event is dated by when it happened."></picture></a>
+<a href="https://clean99.github.io/software-factory/board.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://clean99.github.io/software-factory/activity-dark.svg"><img src="https://clean99.github.io/software-factory/activity-light.svg" width="880" alt="Daily activity from 2026-11-29 to 2026-12-26, Asia/Singapore dates: 197 pull requests opened, 69 merged and 20 closed without merge. Each event is dated by when it happened."></picture></a>
 
-**Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (22 merged, 9th of 369 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (20, 26th of 454) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (14, 16th of 240) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 307) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 5th of 84) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (10, 44th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-13.
+**Active contributor to** [knip](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (22 merged, 8th of 391 contributors) · [Effect](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (20, 25th of 456) · [assistant-ui](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (14, 18th of 264) · [Arize Phoenix](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 32nd of 313) · [React Hook Form resolvers](https://github.com/react-hook-form/resolvers/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (12, 5th of 89) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (10, 26th of 464). Ranks are by commits in GitHub's contributor list on 2026-12-26.
 
 **Selected pull requests**
 
@@ -101,6 +101,7 @@ Frontend and full-stack engineer working on AI agents: how they get context, how
 - [Fabric](https://github.com/danielmiessler/Fabric/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (3): `fabric -y --transcript` works for videos whose title is longer than the file name limit, such as long Hindi, Thai, Chinese or Japanese titles; `fabric -q` sends the whole question to Jina search when it contains `#`, `?` or `%`, instead of cutting it or failing; `fabric -L` lists every Gemini model, not only the first page of 50
 - [Select2](https://github.com/select2/select2/pull/6549): the Macedonian length messages say how many characters are missing or too many, instead of `undefined` or the limit
 - [ImageMagick](https://github.com/ImageMagick/ImageMagick/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (2): a 144 dpi PNG saved as JPEG stays 144 dpi instead of 143, and a 60 fps WebP saved as GIF keeps a frame delay of 2/100 s instead of 1/100 s, because both values are now rounded, not cut off
+- [node-saml](https://github.com/node-saml/node-saml/pull/531): an `AuthnRequest` can name its ACS endpoint by registered index (`assertionConsumerServiceIndex`), for identity providers that select the endpoint that way
 <!-- factory:merged:end -->
 
 - Earlier: [Ant Design](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (test suite migration to Testing Library), [screenshot-to-code](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) (stop button, live code editing, image-comparison debugging), [LlamaIndexTS](https://github.com/run-llama/LlamaIndexTS/pull/1614)
