@@ -16,7 +16,7 @@ I'm dedicated to contributing to the open-source community.
 | Project | Pull requests | Contributor rank |
 | --- | --- | --- |
 | [**knip**](https://github.com/webpro-nl/knip) | [25 merged](https://github.com/webpro-nl/knip/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) | 8th of 391 |
-| [**Effect**](https://github.com/Effect-TS/effect) | [23 merged](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) | 25th of 456 |
+| [**Effect**](https://github.com/Effect-TS/effect) | [24 merged](https://github.com/Effect-TS/effect/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) | 25th of 456 |
 | [**assistant-ui**](https://github.com/assistant-ui/assistant-ui) | [14 merged](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) | 18th of 264 |
 | [**Arize Phoenix**](https://github.com/Arize-ai/phoenix) | [13 merged](https://github.com/Arize-ai/phoenix/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) | 32nd of 313 |
 | [**Mantine**](https://github.com/mantinedev/mantine) | [13 merged](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3Aclean99+is%3Amerged) | 26th of 464 |
